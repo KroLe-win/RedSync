@@ -23,6 +23,7 @@ Real-time 3-zone audio-reactive LED sync for the **REDMAGIC 11 Pro** (`aw22xxx_l
 
 - **Device:** REDMAGIC 11 Pro (uses `/sys/class/leds/aw22xxx_led`)
 - **Root (`su`) access:** Required to write to the `aw22xxx_led` driver
+- Root Tutorial: [Here](https://www.reddit.com/r/RedMagic/s/oVffm9pAvj) 
 - **`RECORD_AUDIO` permission:** Required for real-time Android `Visualizer` FFT/waveform capture
 - **Battery Optimization:** Set to **Unrestricted** so the system doesn't kill sync in the background
 
