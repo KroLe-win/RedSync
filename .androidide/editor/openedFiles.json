@@ -1,0 +1,35 @@
+{
+  "allFiles": [
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/RgbBeatSync/build.gradle.kts",
+      "selection": {
+        "end": {
+          "column": 0,
+          "index": 0,
+          "line": 0
+        },
+        "start": {
+          "column": 0,
+          "index": 0,
+          "line": 0
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/RgbBeatSync/app/build.gradle.kts",
+      "selection": {
+        "end": {
+          "column": 0,
+          "index": 1829,
+          "line": 66
+        },
+        "start": {
+          "column": 0,
+          "index": 1829,
+          "line": 66
+        }
+      }
+    }
+  ],
+  "selectedFile": "/storage/emulated/0/AndroidIDEProjects/RgbBeatSync/app/build.gradle.kts"
+}
